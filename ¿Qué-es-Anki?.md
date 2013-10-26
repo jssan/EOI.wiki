@@ -11,3 +11,8 @@ Si quieres saber más sobre el repaso espaciado puedes visitar:
 [Repaso espaciado - Wikipedia](https://es.wikipedia.org/wiki/Repaso_espaciado)
 
 [Spaced repetition - Wikipedia](https://en.wikipedia.org/wiki/Spaced_repetition)
+
+
+|        |        |
+|-------------|-------------|
+| [Volver al principio](https://github.com/jssan/EOI/wiki) | [Siguiente] |
