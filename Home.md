@@ -12,4 +12,4 @@ En esta wiki va a estar toda la información necesaria para usar el programa **A
 
 ## ¿Alguna pregunta? ¿Necesitas ayuda?
 
-[[Contacta conmigo]] de diferentes maneras e intentaré ayudarte.
+[Contacta conmigo](https://github.com/jssan/EOI/wiki/Contacta-conmigo) de diferentes maneras e intentaré ayudarte.
