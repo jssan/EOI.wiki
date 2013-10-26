@@ -1,7 +1,7 @@
 | Quiero instalarlo en... |
 |-------------------------|
 | [Android](https://github.com/jssan/EOI/wiki/Instalaci%C3%B3n-en-Android) |
-| [GNU/Linux]() |
+| [GNU/Linux](https://github.com/jssan/EOI/wiki/Instalaci%C3%B3n-en-GNU-Linux) |
 | [BSD](https://github.com/jssan/EOI/wiki/Instalaci%C3%B3n-en-BSD) |
 | [Mac]() |
 | [iOS (iPhone y iPad)]() |
