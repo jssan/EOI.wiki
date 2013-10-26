@@ -4,6 +4,8 @@ Aún no tengo fijado el sistema pero seguramente mantenga paquetes que se corres
 
 El tema de las versiones es importante porque aún no tengo muy claro bajo qué circunstancias la actualización de un paquete a una versión más reciente va a poner a cero vuestras estadísticas personales en la aplicación, lo que supondría que conceptos que conocéis muy bien volverían a aparecer con frecuencia, etc.
 
+Aún tengo que explorar la versión web del programa para la sincronización entre dispositivos.
+
 ## Frecuencia de actualización
 
 Mi intención es mantener este repositorio sincronizado con el archivo que esté usando para que siempre tengáis la versión más reciente posible.
