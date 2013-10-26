@@ -1,4 +1,4 @@
-Anki tiene versiones para Windows, Mac, GNU/Linux, Android e iOS, entre otros, además de una versión web. En este tutorial vamos a asumir una instalación en Windows, si no es tu caso [[sigue el enlace para la instalación en otras plataformas]].
+Anki tiene versiones para Windows, Mac, GNU/Linux, Android e iOS, entre otros, además de una versión web. En este tutorial vamos a asumir una instalación en Windows, si no es tu caso [sigue el enlace para la instalación en otras plataformas](https://github.com/jssan/EOI/wiki/Instalaci%C3%B3n-en-otras-plataformas).
 
 ## Instalación en Windows
 
