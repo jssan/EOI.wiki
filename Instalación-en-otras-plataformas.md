@@ -1,6 +1,6 @@
 | Quiero instalarlo en... |
 |-------------------------|
-| [Android]() |
+| [Android](https://github.com/jssan/EOI/wiki/Instalaci%C3%B3n-en-Android) |
 | [GNU/Linux]() |
 | [BSD]() |
 | [Mac]() |
