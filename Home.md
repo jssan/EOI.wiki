@@ -1,1 +1,15 @@
-Welcome to the EOI wiki!
+Hallo!
+
+En esta wiki va a estar toda la información necesaria para usar el programa **Anki** y sacarle partido a la hora de **memorizar más fácilmente el vocabulario** que utilizamos en clase. Deberíais empezar visitando '¿Qué es Anki?' para saber un poco de qué va y luego pasar a la guía de instalación.
+
+## Navegación rápida
+
+| ¿Qué es Anki?             | Cómo instalar el programa              | Cómo importar tarjetas          | Guía de versiones                  |
+|----------------------------|---------------------------------|-------------------------------|---------------------------|
+| ![¿Qué es Anki?](https://raw.github.com/jssan/EOI/master/images/acerca.png) | ![Cómo instalar el programa](https://raw.github.com/jssan/EOI/master/images/instalacion.png) | ![Cómo importar tarjetas](https://raw.github.com/jssan/EOI/master/images/importar.png) | ![Guía de versiones](https://raw.github.com/jssan/EOI/master/images/paquetes.png) |
+| [[¿Qué es Anki?|Anki-introduccion]] | [[Cómo instalar el programa|index-instalacion]]       | [[Cómo importar tarjetas|importando-paquetes]] | [[Guía de versiones|sobre-las-versiones]]|
+| Qué es Anki y para qué sirve | Guía de instalación paso a paso para diversas plataformas | Guía de importación y uso básico de las tarjetas | Cómo están organizados los paquetes para su estudio |
+
+## ¿Alguna pregunta? ¿Necesitas ayuda?
+
+[[Contacta conmigo]] de diferentes maneras e intentaré ayudarte.
