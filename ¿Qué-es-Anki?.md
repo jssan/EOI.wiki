@@ -4,14 +4,13 @@ El programa nos irá presentando **tarjetas de vocabulario** sobre las que tendr
 
 Es recomendable intentar repasar con frecuencia, pero no es necesario que empleemos largos periodos de tiempo.
 
-***
-
 Si quieres saber más sobre el repaso espaciado puedes visitar:
 
 [Repaso espaciado - Wikipedia](https://es.wikipedia.org/wiki/Repaso_espaciado)
 
 [Spaced repetition - Wikipedia](https://en.wikipedia.org/wiki/Spaced_repetition)
 
+***
 
 | Paso previo | Siguiente |
 |-------------|-------------|
