@@ -16,7 +16,7 @@ Me lo pedís en clase que ya recibo bastante spam xD
 
 ### Paloma mensajera
 
-Mi gata tiene una historia de malas relaciones con las aves, por lo que nos os recomiendo este medio ya que no es seguro que vaya a recibir vuestro mensaje.
+Mi gata tiene un historial de malas relaciones con las aves, por lo que no os recomiendo este medio ya que no es seguro que vaya a recibir vuestro mensaje.
 
 ### Señal de Batman
 
