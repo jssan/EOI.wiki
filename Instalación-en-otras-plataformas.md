@@ -2,6 +2,6 @@
 |-------------------------|
 | [Android](https://github.com/jssan/EOI/wiki/Instalaci%C3%B3n-en-Android) |
 | [GNU/Linux]() |
-| [BSD]() |
+| [BSD](https://github.com/jssan/EOI/wiki/Instalaci%C3%B3n-en-BSD) |
 | [Mac]() |
 | [iOS (iPhone y iPad)]() |
