@@ -1,6 +1,6 @@
 Hallo!
 
-En esta wiki va a estar toda la información necesaria para usar el programa **Anki** y sacarle partido a la hora de **memorizar más fácilmente el vocabulario** que utilizamos en clase. Deberíais empezar visitando '¿Qué es Anki?' para saber un poco de qué va y luego pasar a la guía de instalación.
+En esta wiki va a estar toda la información necesaria para usar el programa **Anki** y sacarle partido a la hora de **memorizar más fácilmente el vocabulario** que utilizamos en clase. Deberíais empezar visitando **'[¿Qué es Anki?](https://github.com/jssan/EOI/wiki/%C2%BFQu%C3%A9-es-Anki%3F)'** para saber un poco de qué va y luego pasar a la guía de instalación.
 
 ## Navegación rápida
 
