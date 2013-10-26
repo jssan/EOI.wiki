@@ -13,6 +13,6 @@ Si quieres saber más sobre el repaso espaciado puedes visitar:
 [Spaced repetition - Wikipedia](https://en.wikipedia.org/wiki/Spaced_repetition)
 
 
-|        |        |
+| < | > |
 |-------------|-------------|
 | [Volver al principio](https://github.com/jssan/EOI/wiki) | [Siguiente] |
