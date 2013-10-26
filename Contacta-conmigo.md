@@ -10,7 +10,7 @@ Esta misma web tiene un sistema de 'tickets' para comunicar errores, hay que hac
 
 ## Email
 
-Me lo pedís en clase que ya recibo bastante spam xD
+Me lo pedís en clase que ya recibo bastante spam xD o lo miráis en [mi perfil](https://github.com/jssan) que viene bien ofuscadito.
 
 ## Otros
 
