@@ -1,1 +1,1 @@
-No mientas, no usas BSD, y si lo usas no necesitas que te explique nada.
+No mientas, no usas BSD, y si lo usas no necesitas que te explique nada, RTFM.
