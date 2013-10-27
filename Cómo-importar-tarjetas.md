@@ -2,7 +2,7 @@ Una vez instalado el programa sólo necesitamos un mazo de tarjetas para poder e
 
 ![lista](https://raw.github.com/jssan/EOI/master/images/import01.png)
 
-En este caso el archivo **EOI_L1-2.apkg**, que contiene el material de los dos primeros temas. Al hacer clic sobre el archivo la página nos dirá que no puede mostrarlo directamente. 
+En este caso el archivo **EOI_Modul_1.apkg** ~~EOI_L1-2.apkg~~, que contiene el material de los dos primeros temas. Al hacer clic sobre el archivo la página nos dirá que no puede mostrarlo directamente. 
 
 ![show raw](https://raw.github.com/jssan/EOI/master/images/import02.png)
 
@@ -10,7 +10,7 @@ Pero bastará con que hagamos clic en **'View Raw'** para descargar el archivo.
 
 ![Descargando](https://raw.github.com/jssan/EOI/master/images/import03.png)
 
-Si no se ha asociado el formato de archivo en el navegador o preferimos guardarlo habrá que importar el mazo. Para eso haremos clic en el botón **'Importar archivo'** de la pantalla principal de Anki y se abrirá una ventana en la que deberemos navegar hasta la ubicación en la que se haya descargado el archivo **EOI_L1-2.apkg**. Seleccionaremos el archivo y haremos clic en **'Abrir'**.
+Si no se ha asociado el formato de archivo en el navegador o preferimos guardarlo habrá que importar el mazo. Para eso haremos clic en el botón **'Importar archivo'** de la pantalla principal de Anki y se abrirá una ventana en la que deberemos navegar hasta la ubicación en la que se haya descargado el archivo **EOI_Modul_1.apkg** ~~EOI_L1-2.apkg~~. Seleccionaremos el archivo y haremos clic en **'Abrir'**.
 
 ![Importando](https://raw.github.com/jssan/EOI/master/images/import04.png)
 
