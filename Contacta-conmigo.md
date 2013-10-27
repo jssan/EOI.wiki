@@ -1,4 +1,4 @@
-Si detectáis algún error, si creéis que falta algo, si queréis añadir cualquier cosa, si queréis colaborar, para lo que sea, os podéis poner en contacto conmigo por diversas vías.
+Si detectáis algún error, si creéis que falta algo, si queréis añadir cualquier cosa, si queréis colaborar o amenazarme de muerte, para lo que sea, os podéis poner en contacto conmigo por diversas vías.
 
 ## GitHub
 
