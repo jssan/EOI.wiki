@@ -1,6 +1,6 @@
 ## Versionado
 
-Aún no tengo fijado el sistema pero seguramente mantenga paquetes que se correspondan con el contenido de **tres temas**, lo que equivale a **un modulo** según el libro, y un **paquete acumulativo** con **todo el contenido de la asignatura**.
+Aún no tengo fijado el sistema pero seguramente mantenga paquetes que se correspondan con el contenido de **tres temas**, lo que equivale a **un módulo** según el libro, y un **paquete acumulativo** con **todo el contenido de la asignatura**.
 
 El tema de las versiones es importante porque aún no tengo muy claro bajo qué circunstancias la actualización de un paquete a una versión más reciente va a poner a cero vuestras estadísticas personales en la aplicación, lo que supondría que conceptos que conocéis muy bien volverían a aparecer con frecuencia, etc.
 
