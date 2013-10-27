@@ -10,7 +10,7 @@ Una vez instalado sólo necesitamos un mazo de tarjetas para poder empezar a usa
 
 ![View code](https://raw.github.com/jssan/EOI/master/images/android03.png)
 
-Y nos fijaremos en las entradas de la lista con extensión **apkg**. En este caso el archivo **EOI_L1-2.apkg**, que contiene el material de los dos primeros temas. Al hacer clic sobre el archivo la página probablemente nos dirá que es demasiado grande y no puede mostrarlo, así que haremos clic en **'desktop view'** y la web adquirirá un aspecto como el siguiente:
+Y nos fijaremos en las entradas de la lista con extensión **apkg**. En este caso el archivo **EOI_Modul_1.apkg** ~~EOI_L1-2.apkg~~, que contiene el material de los dos primeros temas. Al hacer clic sobre el archivo la página probablemente nos dirá que es demasiado grande y no puede mostrarlo, así que haremos clic en **'desktop view'** y la web adquirirá un aspecto como el siguiente:
 
 ![Desktop view](https://raw.github.com/jssan/EOI/master/images/import02.png)
 
