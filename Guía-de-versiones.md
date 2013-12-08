@@ -17,3 +17,6 @@ Sigo el código de color utilizado en el libro:
 ### Número
 
 Al igual que con el género utilizo el mismo código de color siendo los plurales invariables de color amarillo
+
+#### Nota
+A partir del tercer módulo abandono el código de colores ya que considero que hemos alcanzado un nivel suficiente como para no necesitar más que el artículo.
