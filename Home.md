@@ -2,7 +2,7 @@
 
 En esta wiki va a estar toda la información necesaria para usar el programa **Anki** y sacarle partido a la hora de **memorizar más fácilmente el vocabulario** que utilizamos en clase. Deberíais empezar visitando **'[¿Qué es Anki?](https://github.com/jssan/EOI/wiki/%C2%BFQu%C3%A9-es-Anki%3F)'** para saber un poco de qué va y luego pasar a la guía de instalación.
 
-* **Actualización (03/01/2014):** subida la versión inicial del 'Modul 3'.
+* **Actualización (07/01/2014):** subida la versión inicial del 'Modul 3'.
 * **Actualización (08/12/2013):** subida la versión final del 'Modul 2'.
 * **Actualización (10/11/2013):** subida la versión final del paquete correspondiente al 'Modul 1'.
 
