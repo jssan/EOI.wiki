@@ -4,10 +4,6 @@ Si detectáis algún error, si creéis que falta algo, si queréis añadir cualq
 
 Esta misma web tiene un sistema de 'tickets' para comunicar errores, hay que hacer clic en la barra lateral derecha, en el icono con el signo de exclamación que tiene la etiqueta 'Issues'.
 
-## Twitter
-
-[@J455](http://www.twitter.com/J455)
-
 ## Email
 
 Me lo pedís en clase que ya recibo bastante spam xD o lo miráis en [mi perfil](https://github.com/jssan) que viene bien ofuscadito.
